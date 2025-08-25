@@ -1,0 +1,67 @@
+.s-servicos {
+    text-align: center;
+    background-color: var(--preto);
+    padding: 8em;
+    height: 13.3em;
+    box-shadow: 0 0 30px 10px rgba(0,0,0,0.8); 
+}
+
+.titulo-servicos {  
+    font-size: 5em;                                                                 
+    font-weight: 600;
+    color: var(--rosa);
+}
+
+.subtitulo-servicos {
+    color: var(--branco);
+    padding-top: 1em;
+    font-size: 2em;
+    font-weight: 400;
+}
+
+.icone-servicos {
+    width: 1.2em;
+}
+
+.servicos-eventos {
+    padding-top: 9.1em;
+    padding-bottom: 10em;
+    background-color: var(--branco);
+    box-shadow: 0 0 30px 10px rgba(0,0,0,0.8); 
+}
+
+.titulo-eventos {
+    color: var(--ciano);
+    font-size: 5em;
+    font-weight: 600;
+    text-align: center;
+    padding-bottom: 0.5em;
+}
+
+.lista-eventos {
+    text-align: center;
+}
+
+.icone-eventos {
+    padding-left: 0.1em;
+    width: 1.2em;
+}
+
+.li-eventos {
+    padding-top: 0.2em;
+    font-size: 3em;
+}
+
+.icone-lista {
+    width: 4em;
+    padding-bottom: 1em;
+}
+
+.div-li-eventos {
+    display: flex;
+    justify-content: center;
+}
+
+.scroll {
+    height: em;
+}

@@ -1,0 +1,342 @@
+.servicos-cardapio {
+    background-color: var(--preto);
+    padding: 4em;
+     box-shadow: 
+    inset 20px -10px 20px -20px rgba(0,0,0,0.8),  
+    inset 0 -10px 20px -10px rgba(0,0,0,0.8); 
+    scroll-margin-top: 200em;
+}
+
+.titulo-cardapio {
+    text-align: center;
+    font-size: 5em;
+    font-weight: 600;
+    color: var(--rosa);
+    padding-top: 0.8em;
+}
+
+.icone-cardapio {
+    width: 1em;
+}
+
+.subtitulo-cardapio {
+     color: var(--branco);
+    padding-top: 1em;
+    font-size: 2em;
+    font-weight: 400;
+    padding-left: 2em;
+    padding-bottom: 2em;
+}
+
+.cardapio-1 {
+    display: flex;
+}
+
+.mini-lanches {
+    background-color: var(--branco);
+    height: 40em;
+    width: 640px;
+    border: 4px solid var(--rosa) ;
+    margin: 1em;
+    border-radius:30px ;
+}
+
+.docinhos {
+    background-color: var(--branco);
+    height: 40em;
+    width: 640px;
+    border: 4px solid var(--ciano) ;
+    margin: 1em;
+    border-radius:30px ;
+}
+
+.bebidas {
+    background-color: var(--branco);
+    height: 40em;
+    width: 640px;
+    border: 4px solid var(--preto) ;
+    margin: 1em;
+    border-radius:30px ;
+}
+
+.pratos-quentes {
+    background-color: var(--branco);
+    height: 40em;
+    width: 640px;
+    border: 4px solid var(--preto) ;
+    margin: 1em;
+    border-radius:30px ;
+}
+
+.carrinhos-tematicos {
+    background-color: var(--branco);
+    height: 40em;
+    width: 640px;
+    border: 4px solid var(--rosa) ;
+    margin: 1em;
+    border-radius:30px ;
+}
+
+.decoracao-personalizada {
+    background-color: var(--branco);
+    height: 40em;
+    width: 640px;
+    border: 4px solid var(--ciano) ;
+    margin: 1em;
+    border-radius:30px ;
+}
+
+.titulo-mini-lanches {
+    color: var(--rosa);
+    font-size: 2.5em;
+    font-weight: 600;
+    padding-top: 1.3em;
+    padding-bottom: 0.5em;
+    text-align: center;
+}
+
+.li-mini-lanches {
+    position: relative;
+    padding-left: 4em;
+    padding-top: 0.5em;
+    padding-bottom: 1em;
+    text-align: center;
+    font-size: 1.8em;
+    text-align:left;
+    font-weight: 500;
+}
+
+.li-mini-lanches::before {
+    content: "✔";
+    padding-top: 0.5em;
+    padding-left: 2em;
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--rosa);       
+    font-size: 1.2em;
+
+}
+
+.img-mini-lanches {
+    position: relative;
+    top: 0.2em;
+    padding-left: 0.4em;
+    width: 1.3em;
+}
+
+.titulo-docinhos {
+    color: var(--ciano);
+    font-size: 2.5em;
+    font-weight: 600;
+    padding-top: 0.7em;
+    padding-bottom: 0.6em;
+    text-align: center;
+}
+
+.li-docinhos {
+    position: relative;
+    padding-left: 4em;
+    padding-top: 0.5em;
+    padding-bottom: 2em;
+    text-align: center;
+    font-size: 1.8em;
+    text-align:left;
+    font-weight: 500;
+}
+
+.li-docinhos::before {
+    content: "✔";
+    padding-top: 0.5em;
+    padding-left: 2em;
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--ciano);       
+    font-size: 1.2em;
+
+}
+
+.img-docinhos {
+    position: relative;
+    top: 0.6em;
+    padding-left: 0.4em;
+    width: 1.8em;
+}
+
+.titulo-bebidas {
+    color: var(--preto);
+    font-size: 2.5em;
+    font-weight: 600;
+    padding-top: 0.7em;
+    padding-bottom: 0.5em;
+    text-align: center;
+}
+
+.li-bebidas {
+    position: relative;
+    padding-left: 4em;
+    padding-top: 0.5em;
+    padding-bottom: 2em;
+    text-align: center;
+    font-size: 1.8em;
+    text-align:left;
+    font-weight: 500;
+}
+
+.li-bebidas::before {
+    content: "✔";
+    padding-top: 0.5em;
+    padding-left: 2em;
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--preto);       
+    font-size: 1.2em;
+
+}
+
+.img-bebidas {
+    position: relative;
+    top: 0.3em;
+    padding-left: 0.4em;
+    width: 1.8em;
+}
+
+.titulo-pratos-quentes {
+    color: var(--preto);
+    font-size: 2em;
+    font-weight: 600;
+    padding-top: 0.7em;
+    padding-bottom: 0.5em;
+    text-align: center;
+}
+
+.li-pratos-quentes {
+    position: relative;
+    padding-left: 4em;
+    padding-top: 0.5em;
+    padding-bottom: 2em;
+    text-align: center;
+    font-size: 1.8em;
+    text-align:left;
+    font-weight: 500;
+}
+
+.li-pratos-quentes::before {
+    content: "✔";
+    padding-top: 0.5em;
+    padding-left: 2em;
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--preto);       
+    font-size: 1.2em;
+
+}
+
+.opcional {
+    padding-top: 0.5em;
+    padding-bottom: 1em;
+    text-align: center;
+    font-size: 2.5em;
+    font-weight: 700;
+}
+
+.img-pratos-quentes {
+    position: relative;
+    top: 0.4em;
+    padding-left: 0.4em;
+    width: 1.8em;
+}
+
+.titulo-carrinhos-tematicos {
+    color: var(--rosa);
+    font-size: 2.5em;
+    font-weight: 600;
+    padding-top: 0.3em;
+    padding-bottom: 0.5em;
+    text-align: center;
+}
+
+.li-carrinhos-tematicos {
+    position: relative;
+    padding-left: 4em;
+    padding-top: 0.5em;
+    padding-bottom: 2em;
+    text-align: center;
+    font-size: 1.8em;
+    text-align:left;
+    font-weight: 500;
+}
+
+.li-carrinhos-tematicos::before {
+    content: "✔";
+    padding-top: 0.5em;
+    padding-left: 2em;
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--rosa);       
+    font-size: 1.2em;
+
+}
+
+.img-carrinhos-tematicos {
+    position: relative;
+    top: 0.3em;
+    padding-left: 0.1em;
+    width: 1.8em;
+}
+
+.extra {
+    color: var(--rosa);
+    padding-top: 0.5em;
+    padding-bottom: 1em;
+    text-align: center;
+    font-size: 2.5em;
+    font-weight: 700;
+}
+
+.titulo-decoracao-personalizada {
+    color: var(--ciano);
+    font-size: 2.4em;
+    font-weight: 600;
+    padding-top: 0.4em;
+    padding-bottom: 0.5em;
+    text-align: center;
+}
+
+.li-decoracao-personalizada {
+    position: relative;
+    padding-left: 4em;
+    padding-top: 0.5em;
+    padding-bottom: 2em;
+    text-align: center;
+    font-size: 1.8em;
+    text-align:left;
+    font-weight: 500;
+}
+
+.li-decoracao-personalizada::before {
+    content: "✔";
+    padding-top: 0.5em;
+    padding-left: 2em;
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--ciano);       
+    font-size: 1.2em;
+
+}
+
+.img-decoracao-personalizada {
+    position: relative;
+    top: 0.3em;
+    padding-left: 0.1em;
+    width: 1.8em;
+}
+
+.ciano {
+    color: var(--ciano);
+}

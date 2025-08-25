@@ -1,0 +1,53 @@
+.quem-somos {
+    background-color: var(--preto);
+    box-shadow: 
+    inset 20px -10px 20px -20px rgba(0,0,0,0.8),  
+    inset 0 -10px 20px -10px rgba(0,0,0,0.8); 
+    padding: 4em;
+}
+
+.titulo-quem-somos {
+    text-align: center;
+    font-size: 5em;
+    font-weight: 600;
+    color: var(--rosa);
+    padding-top: 0.8em;
+}
+
+.icone-quem-somos {
+    width: 1.2em;
+    position: relative;
+    padding-left: 0.4em;
+    top: 0.2em;
+}
+
+.quem-somos-espaço {
+    background-color: #01a6d8;
+    display: flex;
+    justify-content: center;
+}
+
+.quem-somos-texto {
+    font-size: 2em;
+    background-color: var(--branco);
+    text-align: center;
+    text-align: justify;
+    width: 30em;
+    padding: 1em;
+    padding: 3em 5em 0 5em;
+    height: 30em;
+    text-indent: 2em;
+}
+
+.frase-quem-somos {
+    color: var(--rosa);
+    text-align: center;
+    margin-top: 3em;
+    font-weight: 500;
+}
+
+.img-quem-somos {
+    width: 3em;
+    text-align: center;
+    padding: 4em;
+}

@@ -1,0 +1,776 @@
+@import url(reset.css);
+@import url(css/home.css);
+@import url(css/servicos.css);
+@import url(css/cardapio.css);
+@import url(css/galeria.css);
+@import url(css/quemsomos.css);
+@import url(css/contato.css);
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root {
+    --fonte-principal: "Montserrat", sans-serif;
+    --ciano: #01A5D8;
+    --rosa: #FC0C88;
+    --branco: #FFFFFF;
+    --preto: #1d1d1d;
+    --cinza: #272727;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* força altura mínima igual à tela */
+  margin: 0;
+  font-family: var(--fonte-principal);
+}
+
+main {
+  flex: 1; /* ocupa o espaço restante antes do footer */
+}
+
+@media screen and (max-width: 375px) {
+
+  /* MENU */
+  .ul-menu {
+        display: flex;
+        justify-content: center; 
+    }
+
+    .menu-lista {
+        display: none; 
+    }
+
+    .menu-logo {
+        padding-left: 0;
+    }
+
+
+
+    /* BANNER */
+     .s-banner {
+        background-image: url(/assets/banner1.jpg);
+        background-color: rgba(0, 0, 0, 0.8);
+        background-blend-mode: darken;
+        background-position: -43em; 
+        background-repeat: no-repeat;  
+        height: 18em;               
+        padding: 4em 1em;             
+        box-shadow: none;              
+    }
+
+    .titulo-banner {
+        font-size: 2.5em;             
+        line-height: 1.2em;           
+        text-align: center;  
+        padding-top: 1em;
+    }
+
+    .subtitulo-banner {
+        font-size: 1.3em;             
+        line-height: 1.4em;           
+        text-align: center;           
+        padding-top: 0.5em;           
+        padding-left: 0.5em;
+        padding-right: 0.5em;  
+}
+
+
+    /* SERVIÇOS */
+    .s-servicos {
+    text-align: center;
+    background-color: var(--preto);
+    padding: 0em;
+    height: 10em;
+    box-shadow: 0 0 30px 10px rgba(0,0,0,0.8); 
+    }
+
+    .titulo-servicos {  
+    padding-top: 1em;
+    text-align: center;
+    font-size: 2.5em;                                                                 
+    font-weight: 600;
+    color: var(--rosa);
+}
+
+.subtitulo-servicos {
+    display: none;
+}
+
+.icone-servicos {
+    width: 1.2em;
+}
+
+
+    /* SERVIÇOS EVENTOS */
+.servicos-eventos {
+    padding-top: 0em;
+    padding-bottom: 3em;
+    background-color: var(--branco);
+    box-shadow: 0 0 30px 10px rgba(0,0,0,0.8); 
+}
+
+.titulo-eventos {
+    color: var(--ciano);
+    padding-top: 1em;
+    font-size: 2em;
+    font-weight: 600;
+    text-align: center;
+    padding-bottom: 0.5em;
+}
+
+.lista-eventos {
+    text-align: center;
+}
+
+.icone-eventos {
+    padding-left: 0.1em;
+    width: 1.2em;
+}
+
+.li-eventos {
+    padding-top: 0.2em;
+    font-size: 1.3em;
+    font-weight: 500;
+    text-align: center;
+}
+
+.icone-lista {
+    width: 2em;
+    padding-bottom: 1em;
+}
+
+.div-li-eventos {
+    display: flex;
+    justify-content: center;
+}
+
+.scroll {
+    height: em;
+}
+
+
+     /* CARDÁPIO */
+    .servicos-cardapio {
+    background-color: var(--preto);
+    padding: 0em;
+    box-shadow: 
+    inset 20px -10px 20px -20px rgba(0,0,0,0.8),  
+    inset 0 -10px 20px -10px rgba(0,0,0,0.8); 
+    scroll-margin-top: 200em;
+}
+
+.titulo-cardapio {
+    padding: 1em;
+    text-align: center;
+    font-size: 2.5em;                                                                 
+    font-weight: 600;
+    color: var(--rosa);
+}
+
+.icone-cardapio {
+    width: 1em;
+    position: relative;
+    top: 0.1em;
+}
+
+.subtitulo-cardapio {
+    display: none;
+}
+
+
+.cardapio-1 {
+    display: block;
+}
+
+.mini-lanches {
+    background-color: var(--branco);
+    height: 30em;
+    width: 21em;
+    border: 4px solid var(--rosa) ;
+    margin: 1em;
+    border-radius:30px ;
+}
+
+.docinhos {
+    background-color: var(--branco);
+    height: 30em;
+    width: 21em;
+    border: 4px solid var(--ciano) ;
+    margin: 1em;
+    border-radius:30px ;
+}
+
+.bebidas {
+    background-color: var(--branco);
+    height: 30em;
+    width: 21em;
+    border: 4px solid var(--preto) ;
+    margin: 1em;
+    border-radius:30px ;
+}
+
+.pratos-quentes {
+    background-color: var(--branco);
+    height: 30em;
+    width: 21em;
+    border: 4px solid var(--preto) ;
+    margin: 1em;
+    border-radius:30px ;
+}
+
+.carrinhos-tematicos {
+    background-color: var(--branco);
+    height: 30em;
+    width: 21em;
+    border: 4px solid var(--rosa) ;
+    margin: 1em;
+    border-radius:30px ;
+}
+
+.decoracao-personalizada {
+    background-color: var(--branco);
+    height: 30em;
+    width: 21em;
+    border: 4px solid var(--ciano) ;
+    margin: 1em;
+    border-radius:30px ;
+}
+
+.titulo-mini-lanches {
+    color: var(--rosa);
+    font-size: 2em;
+    font-weight: 600;
+    padding-top: 1.3em;
+    padding-bottom: 0.5em;
+    text-align: center;
+}
+
+.li-mini-lanches {
+    position: relative;
+    padding-left: 2.5em;
+    padding-top: 0.5em;
+    padding-bottom: 1em;
+    text-align: center;
+    font-size: 1.2em;
+    text-align:left;
+    font-weight: 500;
+}
+
+.li-mini-lanches::before {
+    content: "✔";
+    padding-top: 0.5em;
+    padding-left: 1em;
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--rosa);       
+    font-size: 1.2em;
+
+}
+
+.img-mini-lanches {
+    position: relative;
+    top: 0.2em;
+    padding-left: 0.4em;
+    width: 1.3em;
+}
+
+.titulo-docinhos {
+    color: var(--ciano);
+    font-size: 2em;
+    font-weight: 600;
+    padding-top: 1.3em;
+    padding-bottom: 0.5em;
+    text-align: center;
+}
+
+.li-docinhos {
+    position: relative;
+    padding-left: 2.5em;
+    padding-top: 0.5em;
+    padding-bottom: 2em;
+    padding-right: 0.3em;
+    text-align: left;
+    font-size: 1.2em;
+    font-weight: 500;
+}
+
+.li-docinhos::before {
+    content: "✔";
+    padding-top: 0.5em;
+    padding-left: 1em;
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--ciano);       
+    font-size: 1.2em;
+
+}
+
+.img-docinhos {
+    position: relative;
+    top: 0.6em;
+    padding-left: 0.4em;
+    width: 1.8em;
+}
+
+.titulo-bebidas {
+    color: var(--preto);
+    font-size: 2em;
+    font-weight: 600;
+    padding-top: 1.3em;
+    padding-bottom: 0.5em;
+    text-align: center;
+}
+
+.li-bebidas {
+    position: relative;
+    padding-left: 2.5em;
+    padding-top: 0.5em;
+    padding-bottom: 4em;
+    text-align: center;
+    font-size: 1.2em;
+    text-align:left;
+    font-weight: 500;
+}
+
+.li-bebidas::before {
+    content: "✔";
+    padding-top: 0.5em;
+    padding-left: 1em;
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--preto);       
+    font-size: 1.2em;
+
+}
+
+.img-bebidas {
+    position: relative;
+    top: 0.3em;
+    padding-left: 0.4em;
+    width: 1.8em;
+}
+
+.titulo-pratos-quentes {
+    color: var(--preto);
+    font-size: 1.5em;
+    font-weight: 600;
+    padding-top: 1.3em;
+    padding-bottom: 0.5em;
+    text-align: center;
+}
+
+.li-pratos-quentes {
+    position: relative;
+    padding-left: 2.5em;
+    padding-top: 0.5em;
+    padding-bottom: 1em;
+    text-align: center;
+    font-size: 1.2em;
+    text-align:left;
+    font-weight: 500;
+}
+
+.li-pratos-quentes::before {
+    content: "✔";
+    padding-top: 0.5em;
+    padding-left: 1em;
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--preto);       
+    font-size: 1.2em;
+
+}
+
+.opcional {
+    padding-top: 0.5em;
+    padding-bottom: 1em;
+    text-align: center;
+    font-size: 2em;
+    font-weight: 700;
+}
+
+.img-pratos-quentes {
+    position: relative;
+    top: 0.4em;
+    padding-left: 0.4em;
+    width: 1.8em;
+}
+
+.titulo-carrinhos-tematicos {
+    color: var(--rosa);
+    font-size: 1.5em;
+    font-weight: 600;
+    padding-top: 1.3em;
+    padding-bottom: 0.5em;
+    text-align: center;
+}
+
+.li-carrinhos-tematicos {
+    position: relative;
+    padding-left: 2.5em;
+    padding-top: 2em;
+    padding-bottom: 1em;
+    text-align: center;
+    font-size: 1.2em;
+    text-align:left;
+    font-weight: 500;
+}
+
+.li-carrinhos-tematicos::before {
+    content: "✔";
+    padding-top: 0.5em;
+    padding-left: 1em;
+    position: absolute;
+    left: 2;
+    top: 1em;
+    color: var(--rosa);       
+    font-size: 1.2em;
+
+}
+
+.img-carrinhos-tematicos {
+    position: relative;
+    top: 0.3em;
+    padding-left: 0.1em;
+    width: 1.8em;
+}
+
+.extra {
+    color: var(--rosa);
+    padding-top: 0.5em;
+    padding-bottom: 1em;
+    text-align: center;
+    font-size: 2em;
+    font-weight: 700;
+}
+
+.titulo-decoracao-personalizada {
+    color: var(--ciano);
+    font-size: 1.3em;
+    font-weight: 600;
+    padding-top: 1.3em;
+    padding-bottom: 0.5em;
+    text-align: center;
+}
+
+.li-decoracao-personalizada {
+    position: relative;
+    padding-left: 2.5em;
+    padding-top: 0.5em;
+    padding-bottom: 4em;
+    text-align: center;
+    font-size: 1.2em;
+    text-align:left;
+    font-weight: 500;
+}
+
+.li-decoracao-personalizada::before {
+    content: "✔";
+    padding-top: 0.5em;
+    padding-left: 1em;
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--ciano);       
+    font-size: 1.2em;
+
+}
+
+.img-decoracao-personalizada {
+    position: relative;
+    top: 0.3em;
+    padding-left: 0.1em;
+    width: 1.8em;
+}
+
+.ciano {
+    color: var(--ciano);
+}
+
+   /* GALERIA */
+
+   .div-titulo-galeria {
+    background-color: var(--preto);
+    box-shadow: 
+    inset 20px -10px 20px -20px rgba(0,0,0,0.8),  
+    inset 0 -10px 20px -10px rgba(0,0,0,0.8); 
+    padding: 2em;
+}
+
+.titulo-galeria {
+     padding: 1em;
+    text-align: center;
+    font-size: 2.5em;                                                                 
+    font-weight: 600;
+    color: var(--rosa);
+}
+
+.subtitulo-galeria {
+    display: none;
+}
+
+.icone-galeria {
+    width: 1em;
+    position: relative;
+    padding-left: 0.4em;
+    top: 0.2em;
+}
+
+.galeria-zezeelele {
+    background-color: var(--ciano);
+    box-shadow: 
+    inset 20px -10px 20px -20px rgba(0,0,0,0.8),  
+    inset 0 -10px 20px -10px rgba(0,0,0,0.8); 
+    padding: 0em;
+    padding-top: 3em;
+}
+
+.titulo-zezeelele {
+    text-align: center;
+    font-size: 2em;
+    font-weight: 600;
+    color: var(--branco);
+}
+
+.galeria-zezeelele-icon {
+    position: relative;
+    padding-left: 0.3em;
+    top: 0.8em;
+    width: 3em;
+}
+
+.ul-galeria {
+    display: block;
+    justify-content: center;
+    margin:0em;
+}
+
+.image-galeria {
+    width: 21.5em;
+    padding-top: 2em;
+    border-radius: 3em;
+}
+
+.li-galeria {
+    list-style: none;
+}
+
+.galeria-nossasfestas {
+    background-color: var(--ciano);
+    box-shadow: 
+    inset 20px -10px 20px -20px rgba(0,0,0,0.8),  
+    inset 0 -10px 20px -10px rgba(0,0,0,0.8); 
+    height: 4em;
+}
+
+.titulo-nossasfestas {
+    text-align: center;
+    font-size: 2em;
+    font-weight: 600;
+    color: var(--branco);
+}
+
+.galeria-nossasfestas-icon{
+    position: relative;
+    width: 3em;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.8);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999; 
+}
+
+.modal img {
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 10px;
+}
+
+.img-quinze {
+    height: 14em;
+}
+
+/* QUEM SOMOS */
+
+.quem-somos {
+    background-color: var(--preto);
+    box-shadow: 
+    inset 20px -10px 20px -20px rgba(0,0,0,0.8),  
+    inset 0 -10px 20px -10px rgba(0,0,0,0.8); 
+    padding: 4em;
+}
+
+.titulo-quem-somos {
+    text-align: center;
+    font-size: 2em;
+    font-weight: 600;
+    color: var(--rosa);
+    padding-top: 0.8em;
+}
+
+.icone-quem-somos {
+    width: 1.2em;
+    position: relative;
+    padding-left: 0.4em;
+    top: 0.2em;
+}
+
+.quem-somos-espaço {
+    background-color: #01a6d8;
+}
+
+.quem-somos-texto {
+    font-size: 1em;
+    background-color: var(--branco);
+    text-align: justify;
+    width: 30em;
+    padding: 3em 1em 0 1em;
+    height: 40em;
+    text-indent: 2em;
+}
+
+.frase-quem-somos {
+    text-indent: 0;
+    color: var(--rosa);
+    text-align: center;
+    margin-top: 2em;
+    font-weight: 500;
+    font-size: 1em;
+}
+
+.img-quem-somos {
+    width: 3em;
+    text-align: center;
+    padding: 4em;
+}
+
+/* CONTATO */ 
+
+.s-contatos {
+    background-color: var(--preto);
+    box-shadow: 
+    inset 20px -10px 20px -20px rgba(0,0,0,0.8),  
+    inset 0 -10px 20px -10px rgba(0,0,0,0.8); 
+    padding: 1em 4em 4em 4em;
+}
+
+.titulo-contatos {
+    text-align: center;
+    font-size: 2.4em;
+    font-weight: 600;
+    color: var(--rosa);
+}
+
+
+.contato {
+    padding: 1em;
+    background-color: var(--ciano);
+  }
+
+  .contatos {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .telefones, .enderecos {
+    width: 100%;
+    margin-bottom: 2em;
+    padding: 0.5em 1em;
+    box-sizing: border-box;
+  }
+
+  
+  .p-contato, .h2-horarios, .h2-telefones, 
+  .p-horarios, .p-telefones, .h2-enderecos, .p-enderecos {
+    padding: 1em 1em 1em 1em;
+    text-align: center;
+    font-size: 1.2em; 
+    margin-bottom: 0.5em;
+  }
+  
+  .ul-enderecos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+  }
+
+  .li-enderecos {
+    margin-bottom: 1em;
+  }
+
+  .img-enderecos {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+
+  
+  body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+
+  main {
+    flex: 1;
+  }
+
+  .rodape {
+    height: auto;
+    padding: 2em 1em;
+    background-color: var(--preto);
+    text-align: center;
+  }
+
+  .titulo-direitos {
+    font-size: 1em;
+    padding: 0.5em 0;
+  }
+
+  .ul-redes {
+    height: 8em;
+    padding: 0;
+  }
+
+  .img-instagram {
+    width: 2em;
+  }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

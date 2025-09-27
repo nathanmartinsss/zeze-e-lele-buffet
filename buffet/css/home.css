@@ -1,0 +1,76 @@
+.nav-menu {  
+    top: 0;
+    position: sticky;
+    width: 100%;  
+    z-index: 1000;
+    box-shadow: 1px 5px 20px 5px rgba(0,0,0,0.6);     
+}
+
+.menu {
+    background-color: var(--ciano);
+    padding-bottom: 0.8em;
+}
+
+.ul-menu {
+    display: flex;
+    gap: 20em;
+    
+}
+
+.menu-lista {
+    display: flex;
+    padding-top: 3.5em;
+    gap: 8em;
+}
+
+.a-menu {
+    text-decoration: none;
+    font-size: 1.6em;
+    font-weight: 600;
+    color: var(--branco);
+}
+
+.a-menu:hover {
+    text-decoration: none;
+    font-size: 1.6em;
+    font-weight: 600;
+    color: var(--rosa);
+}
+
+.menu-logo {
+    padding-left: 6em;
+    padding-top: 1.5em;
+}
+
+.logo-menu {
+    width: 5em;
+}
+
+.s-banner {
+    position: relative;
+    background-image: url(/assets/banner1.jpg);
+     background-color: rgba(0, 0, 0, 0.7);
+     background-blend-mode: darken;
+    height: 29em;
+    box-shadow: 0 0 30px 10px rgba(0,0,0,0.8); 
+    
+}
+
+.titulo-banner {
+    padding-top: 1.8em;
+    text-align: center;
+    color: var(--ciano);
+    font-weight: 600;
+    font-size: 5em;
+}
+
+.subtitulo-banner {
+    color: var(--branco);
+    font-weight: 400;
+    font-size: 2em;
+    text-align: center;
+    padding-top: 1em;
+}
+
+
+

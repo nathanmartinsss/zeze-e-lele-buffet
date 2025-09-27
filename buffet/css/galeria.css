@@ -1,0 +1,124 @@
+.div-titulo-galeria {
+    background-color: var(--preto);
+    box-shadow: 
+    inset 20px -10px 20px -20px rgba(0,0,0,0.8),  
+    inset 0 -10px 20px -10px rgba(0,0,0,0.8); 
+    padding: 4em;
+}
+
+.titulo-galeria {
+    text-align: center;
+    font-size: 5em;
+    font-weight: 600;
+    color: var(--rosa);
+    padding-top: 0.8em;
+}
+
+.subtitulo-galeria {
+    color: var(--branco);
+    padding-top: 1em;
+    font-size: 2em;
+    font-weight: 400;
+    padding-bottom: 2em;
+    text-align: center;
+}
+
+.icone-galeria {
+    width: 1em;
+    position: relative;
+    padding-left: 0.4em;
+    top: 0.2em;
+}
+
+.galeria-zezeelele {
+    background-color: var(--ciano);
+    box-shadow: 
+    inset 20px -10px 20px -20px rgba(0,0,0,0.8),  
+    inset 0 -10px 20px -10px rgba(0,0,0,0.8); 
+    padding: 6em;
+    padding-top: 2em;
+}
+
+.titulo-zezeelele {
+    text-align: center;
+    font-size: 3em;
+    font-weight: 600;
+    color: var(--branco);
+}
+
+.galeria-zezeelele-icon {
+    position: relative;
+    padding-left: 0.3em;
+    top: 0.8em;
+    width: 3em;
+}
+
+.ul-galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin:2em
+}
+
+.image-galeria {
+    width: 35em;
+    padding: 1em;
+    border-radius: 25px;
+}
+
+.li-galeria {
+    list-style: none;
+}
+
+.galeria-nossasfestas {
+    background-color: var(--ciano);
+    box-shadow: 
+    inset 20px -10px 20px -20px rgba(0,0,0,0.8),  
+    inset 0 -10px 20px -10px rgba(0,0,0,0.8); 
+    padding: 6em;
+    padding-top: 2em;
+    padding-bottom: 8em;
+}
+
+.titulo-nossasfestas {
+    text-align: center;
+    font-size: 3em;
+    font-weight: 600;
+    color: var(--branco);
+}
+
+.galeria-nossasfestas-icon{
+    position: relative;
+    padding-left: 0.3em;
+    top: 0.8em;
+    width: 3em;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0; 
+  left: 0;
+  width: 100vw;   
+  height: 100vh;  
+  background: rgba(0,0,0,0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  overflow: hidden;  
+}
+
+.modal img {
+  width: 70%;      
+  height: auto;      
+  max-height: 100%;  
+  object-fit: contain; 
+  border-radius: 10px;
+}
+.img-quinze {
+    height: 23.3em;
+}
+
+/* QUEM SOMOS */
+
